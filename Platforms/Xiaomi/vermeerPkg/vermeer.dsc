@@ -118,6 +118,7 @@
   #
   UniXNUPkg/Application/UniXNU/UniXNU.inf
   UniXNUPkg/Driver/UniXNUDxe/UniXNUDxe.inf
+  UniXNUPkg/Driver/UniXNURamDiskDxe/UniXNURamDiskDxe.inf
   vermeerPkg/Drivers/VermeerDisplayDepexDxe/VermeerDisplayDepexDxe.inf
   vermeerPkg/Drivers/VermeerGopLogDxe/VermeerGopLogDxe.inf
   vermeerPkg/Drivers/VermeerBootMemoryDxe/VermeerBootMemoryDxe.inf
