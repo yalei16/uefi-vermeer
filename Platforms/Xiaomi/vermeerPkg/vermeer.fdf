@@ -95,6 +95,7 @@ READ_LOCK_STATUS   = TRUE
   # UniXNU
   INF UniXNUPkg/Application/UniXNU/UniXNU.inf
   INF UniXNUPkg/Driver/UniXNUDxe/UniXNUDxe.inf
+  INF UniXNUPkg/Driver/UniXNURamDiskDxe/UniXNURamDiskDxe.inf
 
   # 中文启动界面：这里只放应用（UEFI_APPLICATION）。
   # 注册器 VermeerChineseUiDxe 由上面的 Include/DXE.inc 带入，不要再写一遍，
